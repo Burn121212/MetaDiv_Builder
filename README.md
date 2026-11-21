@@ -66,7 +66,7 @@ MetaDiv Builder supports three major metabarcoding markers:
 - Representative sequence selection.
 - Taxonomic traceability through collapse logs.
 
-### Ecological annotation
+### Ecological/Functional annotation (predicted on taxonomy)
 
 - FungalTraits integration for ITS datasets.
 - FAPROTAX integration for 16S datasets.
@@ -105,7 +105,7 @@ MetaDiv Builder v1.8.2 is organized into four principal components:
 
 | Component | Description |
 |---|---|
-| **MetaDiv Builder Core** | Integrates and harmonizes heterogeneous metabarcoding datasets. |
+| **MetaDiv Builder Core (main scripts)** | Integrates and harmonizes heterogeneous metabarcoding datasets. |
 | **MetaDiv FunEco** | Calculates fungal functional structure and taxonomic-functional relationship metrics. |
 | **MetaDiv ValStats** | Evaluates the internal consistency of database construction and taxonomic harmonization. |
 | **MetaDiv Utilities** | Provides complementary tools for taxonomy, sequence comparison, visualization, metadata, and subsets. |
