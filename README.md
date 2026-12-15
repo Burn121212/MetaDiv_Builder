@@ -3,7 +3,7 @@
   <img src="docs/METADIV%20BUILDER%20LOGO%20V1.png" alt="MetaDiv Builder Logo" width="300"/>
 </p>
 
-# MetaDiv Builder v1.8.2
+# MetaDiv Builder v1.8.3
 
 ### A modular framework for metabarcoding data integration, taxonomic harmonization, ecological annotation, and biodiversity analysis
 
@@ -326,7 +326,7 @@ jupyter notebook
 Open:
 
 ```text
-MetaDiv_Builder_v1_8_2_MAIN_SCRIPT.ipynb
+MetaDiv_Builder_v1_8_3_MAIN_SCRIPT.ipynb
 ```
 
 Review the configuration parameters, select the molecular marker, and execute the notebook.
@@ -342,13 +342,13 @@ conda activate metadiv
 Run the main script:
 
 ```bash
-python MetaDiv_Builder_v1_8_2_MAIN_SCRIPT.py --mode ITS
+python MetaDiv_Builder_v1_8_3_MAIN_SCRIPT.py --mode ITS
 ```
 
 Display the complete command-line options:
 
 ```bash
-python MetaDiv_Builder_v1_8_2_MAIN_SCRIPT.py --help
+python MetaDiv_Builder_v1_8_3_MAIN_SCRIPT.py --help
 ```
 
 The default marker is ITS, and the default taxonomic collapsing strategy is `species_only`.
@@ -368,7 +368,7 @@ The examples below use multiline Bash syntax for Linux and macOS. On Windows CMD
 Strict species-level taxonomic collapsing:
 
 ```bash
-python MetaDiv_Builder_v1_8_2_MAIN_SCRIPT.py \
+python MetaDiv_Builder_v1_8_3_MAIN_SCRIPT.py \
   --mode ITS \
   --subset-mode all_eukaryotes \
   --collapse-strategy species_only \
@@ -381,7 +381,7 @@ python MetaDiv_Builder_v1_8_2_MAIN_SCRIPT.py \
 Recursive taxonomic collapsing:
 
 ```bash
-python MetaDiv_Builder_v1_8_2_MAIN_SCRIPT.py \
+python MetaDiv_Builder_v1_8_3_MAIN_SCRIPT.py \
   --mode ITS \
   --subset-mode only_fungi \
   --collapse-strategy all \
@@ -391,7 +391,7 @@ python MetaDiv_Builder_v1_8_2_MAIN_SCRIPT.py \
 ## Example 3. ITS — genus-level collapsing
 
 ```bash
-python MetaDiv_Builder_v1_8_2_MAIN_SCRIPT.py \
+python MetaDiv_Builder_v1_8_3_MAIN_SCRIPT.py \
   --mode ITS \
   --subset-mode all_eukaryotes \
   --collapse-strategy genus \
@@ -401,7 +401,7 @@ python MetaDiv_Builder_v1_8_2_MAIN_SCRIPT.py \
 ## Example 4. 16S — bacteria with FAPROTAX
 
 ```bash
-python MetaDiv_Builder_v1_8_2_MAIN_SCRIPT.py \
+python MetaDiv_Builder_v1_8_3_MAIN_SCRIPT.py \
   --mode 16S \
   --subset-mode only_bacteria \
   --run-faprotax-16s
@@ -410,7 +410,7 @@ python MetaDiv_Builder_v1_8_2_MAIN_SCRIPT.py \
 ## Example 5. COI — metazoans
 
 ```bash
-python MetaDiv_Builder_v1_8_2_MAIN_SCRIPT.py \
+python MetaDiv_Builder_v1_8_3_MAIN_SCRIPT.py \
   --mode CO1 \
   --subset-mode only_metazoa \
   --no-dev-mode
@@ -421,7 +421,7 @@ The main script uses `CO1` as the directory and marker identifier. `COI` is also
 ## Example 6. ITS with functional annotation and Krona export
 
 ```bash
-python MetaDiv_Builder_v1_8_2_MAIN_SCRIPT.py \
+python MetaDiv_Builder_v1_8_3_MAIN_SCRIPT.py \
   --mode ITS \
   --subset-mode all_eukaryotes \
   --collapse-strategy genus \
@@ -436,7 +436,7 @@ python MetaDiv_Builder_v1_8_2_MAIN_SCRIPT.py \
 Developer Mode preserves intermediate files that can be used for validation and debugging.
 
 ```bash
-python MetaDiv_Builder_v1_8_2_MAIN_SCRIPT.py \
+python MetaDiv_Builder_v1_8_3_MAIN_SCRIPT.py \
   --mode ITS \
   --dev-mode
 ```
@@ -446,7 +446,7 @@ Developer Mode must be enabled when preparing datasets for MetaDiv ValStats.
 ## Example 8. Custom project directory
 
 ```bash
-python MetaDiv_Builder_v1_8_2_MAIN_SCRIPT.py \
+python MetaDiv_Builder_v1_8_3_MAIN_SCRIPT.py \
   --project-dir /path/to/metadiv_project \
   --mode ITS
 ```
@@ -474,7 +474,7 @@ Legacy aliases such as `--p-value-threshold` and `--sppn-p-threshold` remain acc
 For additional parameters:
 
 ```bash
-python MetaDiv_Builder_v1_8_2_MAIN_SCRIPT.py --help
+python MetaDiv_Builder_v1_8_3_MAIN_SCRIPT.py --help
 ```
 
 ---
@@ -560,8 +560,8 @@ The following structure represents the principal directories and scripts include
 ```text
 MetaDiv_Builder/
 |
-+-- MetaDiv_Builder_v1_8_2_MAIN_SCRIPT.py
-+-- MetaDiv_Builder_v1_8_2_MAIN_SCRIPT.ipynb
++-- MetaDiv_Builder_v1_8_3_MAIN_SCRIPT.py
++-- MetaDiv_Builder_v1_8_3_MAIN_SCRIPT.ipynb
 |
 +-- MetaDiv_FunEco/
 |   +-- MetaDiv_FunEco_SCRIPT.ipynb
@@ -927,7 +927,7 @@ These analyses are designed to examine whether taxonomic grouping, representativ
 To prepare validation files:
 
 ```bash
-python MetaDiv_Builder_v1_8_2_MAIN_SCRIPT.py \
+python MetaDiv_Builder_v1_8_3_MAIN_SCRIPT.py \
   --mode ITS \
   --dev-mode
 ```
@@ -1158,7 +1158,7 @@ Software repository:
 
 https://github.com/Burn121212/MetaDiv_Builder
 
-Version documented here: **v1.8.2**
+Version documented here: **v1.8.3**
 
 Until the associated manuscript is published, users are encouraged to indicate the software version and repository URL when reporting analyses performed with MetaDiv Builder.
 
@@ -1201,7 +1201,7 @@ Users are encouraged to report reproducible errors, documentation inconsistencie
 ---
 
 <p align="center">
-  <strong>MetaDiv Builder v1.8.2</strong>
+  <strong>MetaDiv Builder v1.8.3</strong>
 </p>
 
 <p align="center">
