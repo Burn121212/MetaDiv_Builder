@@ -61,7 +61,7 @@ MetaDiv Builder supports three major metabarcoding markers:
 - Taxonomic classification based on SINTAX assignments.
 - Configurable bootstrap-score confidence thresholds.
 - Species-, genus-, and recursive taxonomic collapsing.
-- Species Placeholder Number (SPPN) assignment.
+- Species Provisional Number (SPPN) assignment.
 - Abundance aggregation.
 - Representative sequence selection.
 - Taxonomic traceability through collapse logs.
